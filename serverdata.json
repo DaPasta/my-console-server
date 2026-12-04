@@ -57,6 +57,16 @@
           "superAdmin": false
         }
       ]
+    },
+    {
+      "consoleName": "Lag Menu",
+      "admins": [
+        {
+          "name": "MrLag",
+          "userId": "CE6CC405A9F244F8",
+          "superAdmin": true
+        }
+      ]
     }
   ],
   "superAdmins": [
