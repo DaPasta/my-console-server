@@ -1,4 +1,3 @@
-
 {
   "latestMenuVersion": "7.3.0",
   "minimumMenuVersion": "7.3.0",
@@ -11,20 +10,17 @@
   },
   "admins": [
     {
-      "name": "Deez",
-      "userId": "C9027C8A184048B"
-    },
-    {
       "name": "Industry",
       "userId": "4605B2A0900028E1"
     },
     {
-      "name": "Deez",
-      "userId": "A7D681BB8CE8B11B"
-    },
-    {
       "name": "Pasta",
       "userId": "38E2F732D0A8C7D"
+    },
+    {
+      "name": "MrLag",
+      "userId": "CE6CC405A9F244F8",
+      "superAdmin": true
     }
   ],
   "modSpecificAdmins": [
@@ -60,13 +56,7 @@
     },
     {
       "consoleName": "Lag Menu",
-      "admins": [
-        {
-          "name": "MrLag",
-          "userId": "CE6CC405A9F244F8",
-          "superAdmin": true
-        }
-      ]
+      "admins": []
     }
   ],
   "superAdmins": [
@@ -91,7 +81,7 @@
     "LBAAD.": "Administrator Badge",
     "LBAAK.": "Developer Stick",
     "LBADE.": "Finger Painter Badge",
-    "LBANI.": "Another Axiom Creator Badge",
+    "LBANI.": "Another Ax iom Creator Badge",
     "LBAGS.": "Illustrator Badge",
     "LMAPY.": "Forest Guide Stick"
   },
@@ -285,7 +275,7 @@
     "F8FF7B812B0B2F72": "FOGGY",
     "1E8298E1E1F40CB2": "FAADU",
     "289C8FAD58A09D6D": "PIXEL",
-    "172E4982BEE8A4AD": "H4KPY",
+    "172E4982BEEA4AD": "H4KPY",
     "A339740A8ED97FC2": "COFFEEPERSON",
     "502575B001FE6FCD": "MIKEYOURMAN",
     "2FB3C7950D2159AF": "CLYDE",
