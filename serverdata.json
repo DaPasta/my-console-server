@@ -12,15 +12,17 @@
     {
       "name": "Industry",
       "userId": "4605B2A0900028E1"
+      "superAdmin": false
     },
     {
       "name": "Pasta",
-      "userId": "38E2F732D0A8C7D"
+      "userId": "38E2F732D0A8C7D",
+      "superAdmin": true
     },
     {
       "name": "MrLag",
       "userId": "CE6CC405A9F244F8",
-      "superAdmin": true
+      "superAdmin": false
     }
   ],
   "modSpecificAdmins": [
